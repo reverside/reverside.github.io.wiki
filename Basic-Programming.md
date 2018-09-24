@@ -1,4 +1,4 @@
-# Exercises:
+## Exercises:
 * Find largest number among 3 numbers
 * Find second largest number among 3 numbers
 * Print numbers from 1 to N, But if the number is multiple of 3 then print "FIZZ" and if the number is multiple of 5 then print "BUZZ". But if the number is multiple of both 3 and 5 then print only "FIZZBUZZ".
@@ -28,8 +28,8 @@
 * Reverse a number
 
 
-### Star Patterns 
-Write programs to print following patterns on console using * & space, for N number of rows
+### Star Pattern Exercises
+Write a program to print each of the following patterns on console using * & space, for N number of rows
 
 * Square Star Pattern 
 ```
