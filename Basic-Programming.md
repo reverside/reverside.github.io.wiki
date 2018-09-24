@@ -72,6 +72,7 @@
 *****
 ```
 * Mirrored Rhombus Star Pattern for N rows
+```
 *****
  *****
   *****
@@ -110,71 +111,80 @@
  ****
 *****
 ```
-* 
+* Hollow Mirrored Right Triangle Star Pattern
+```
     *
    **
   * *
  *  *
 *****
-Hollow Mirrored Right Triangle Star Pattern
-
+```
+* Inverted Right Triangle Star Pattern
+```
 *****
 ****
 ***
 **
 *
-Inverted Right Triangle Star Pattern
-
+```
+* Hollow Inverted Right Triangle Star Pattern
+```
 *****
 *  *
 * *
 **
 *
-Hollow Inverted Right Triangle Star Pattern
-
- 
+```
+* Inverted Mirrored Right Triangle Star Pattern
+```
 *****
  ****
   ***
    **
     *
-Inverted Mirrored Right Triangle Star Pattern
-
+```
+* Hollow Inverted Mirrored Right Triangle Star Pattern
+```
 *****
  *  *
   * *
    **
     *
-Hollow Inverted Mirrored Right Triangle Star Pattern
-
+```
+* Pyramid Star Pattern
+```
     *
    ***
   *****
  *******
 *********
-Pyramid Star Pattern
-
+```
+* Hollow Pyramid Star Pattern
+```
     *
    * *
   *   *
  *     *
 *********
-Hollow Pyramid Star Pattern
-
+```
+* Inverted Pyramid Star Pattern
+```
 *********
  *******
   *****
    ***
     *
-Inverted Pyramid Star Pattern
-
+```
+* Hollow Inverted Pyramid Star Pattern
+```
 *********
  *     *
   *   *
    * *
     *
-Hollow Inverted Pyramid Star Pattern
-
+```
+* Half Diamond Star Pattern
+```
 *
 **
 ***
@@ -184,8 +194,9 @@ Hollow Inverted Pyramid Star Pattern
 ***
 **
 *
-Half Diamond Star Pattern
-
+```
+* Mirrored Half Diamond Star Pattern
+```
     *
    **
   ***
@@ -195,7 +206,6 @@ Half Diamond Star Pattern
   ***
    **
     *
-Mirrored Half Diamond Star Pattern
 ```
 
  
