@@ -26,7 +26,11 @@
 * Swap first & last digit of a number
 * Check if an alphabet is vowel or consonant
 * Reverse a number
-* Print following Star Patterns 
+
+
+### Star Patterns 
+
+* Square Star Pattern for N rows
 
 ```
 *****
@@ -34,72 +38,79 @@
 *****
 *****
 *****
-Square Star Pattern
-
+```
+* Hollow Square Star Pattern for N rows
+```
 *****
 *   *
 *   *
 *   *
 *****
-Hollow Square Star Pattern
-
+```
+* Hollow Square Star Pattern with Diagonal for N rows
+```
 *****
 ** **
 * * *
 ** **
 *****
-Hollow Square Star Pattern with Diagonal
-
+```
+* Rhombus Star Pattern for N rows
+```
     *****
    *****
   *****
  *****
 *****
-Rhombus Star Pattern
-
+```
+* Hollow Rhombus Star Pattern for N rows
+```
     *****
    *   *
   *   *
  *   *
 *****
-Hollow Rhombus Star Pattern
-
+```
+* Mirrored Rhombus Star Pattern for N rows
 *****
  *****
   *****
    *****
     *****
-Mirrored Rhombus Star Pattern
-
+```
+* Hollow Mirrored Rhombus Star Pattern for N rows
+```
 *****
  *   *
   *   *
    *   *
     *****
-Hollow Mirrored Rhombus Star Pattern
-
- 
+```
+*  Right Triangle Star Pattern for N rows
+```
 *
 **
 ***
 ****
 *****
-Right Triangle Star Pattern
-
+```
+* Hollow Right Triangle Star Pattern
+```
 *
 **
 * *
 *  *
 *****
-Hollow Right Triangle Star Pattern
-
+```
+* Mirrored Right Triangle Star Pattern
+```
     *
    **
   ***
  ****
 *****
-Mirrored Right Triangle Star Pattern
-
+```
+* 
     *
    **
   * *
