@@ -1,11 +1,12 @@
 ## Exercises:
+### Condition Exercises:
 * Find largest number among 3 numbers
 * Find second largest number among 3 numbers
 * Print numbers from 1 to N, But if the number is multiple of 3 then print "FIZZ" and if the number is multiple of 5 then print "BUZZ". But if the number is multiple of both 3 and 5 then print only "FIZZBUZZ".
 * Check if a number is negative, positive or zero.
 * Check if a number is even or odd
 * Check if a year is leap year or not
-
+### Iteration Exercises:
 * Find largest number from an array of numbers
 * Find second largest number from an array of numbers
 * Find if a number is present in an array of numbers
@@ -26,7 +27,6 @@
 * Swap first & last digit of a number
 * Check if an alphabet is vowel or consonant
 * Reverse a number
-
 
 ### Star Pattern Exercises
 Write a program to print each of the following patterns on console using * & space, for N number of rows
