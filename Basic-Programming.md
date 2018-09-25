@@ -2,6 +2,7 @@
 ### Condition Exercises:
 * Find largest number among 3 numbers
 * Find second largest number among 3 numbers
+* Find largest number among 7 numbers
 * Print numbers from 1 to N, But if the number is multiple of 3 then print "FIZZ" and if the number is multiple of 5 then print "BUZZ". But if the number is multiple of both 3 and 5 then print only "FIZZBUZZ".
 * Check if a number is negative, positive or zero.
 * Check if a number is even or odd
