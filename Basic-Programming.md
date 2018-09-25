@@ -1,5 +1,9 @@
-## Exercises:
-### Condition Exercises:
+
+
+
+
+### Exercises:
+#### Condition Exercises:
 * Find largest number among 3 numbers
 * Find second largest number among 3 numbers
 * Find largest number among 7 numbers
@@ -29,7 +33,7 @@
 * Check if an alphabet is vowel or consonant
 * Reverse a number
 
-### Star Pattern Exercises
+#### Star Pattern Exercises
 Write a program to print each of the following patterns on console using * & space, for N number of rows
 
 * Square Star Pattern 
