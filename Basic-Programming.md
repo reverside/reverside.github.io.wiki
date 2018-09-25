@@ -1,7 +1,6 @@
-
-
-
-
+### Basic Programming
+### Objective:
+Objective of this level to ensure that you are familliar with basic programming skills in a programming language.
 ### Exercises:
 #### Condition Exercises:
 * Find largest number among 3 numbers
@@ -11,7 +10,7 @@
 * Check if a number is negative, positive or zero.
 * Check if a number is even or odd
 * Check if a year is leap year or not
-### Iteration Exercises:
+#### Iteration Exercises:
 * Find largest number from an array of numbers
 * Find second largest number from an array of numbers
 * Find if a number is present in an array of numbers
