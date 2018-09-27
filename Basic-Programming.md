@@ -1,6 +1,40 @@
 ### Basic Programming
 ### Objective:
 Objective of this level to ensure that you are familliar with basic programming skills in a programming language.
+
+You must know how to use the followings:
+* Method 
+  How to write a method, 
+  method signature
+  method parameter
+  method return type
+  method naming convention
+* Variable
+  What is a variable ?
+  Different data types
+  How to declare a varibale
+  How to assign value to a variable
+* Operators
+  What is an operator ?
+  Different types of operator 
+  
+* Condition
+  How to write a condition ?
+  Different ways to write condition
+  Nested Conditions
+  Conditional Operator
+  if, if else, switch, if else ladder
+
+* Iteration
+  What is iteration ?
+  When we need to use iteration ?
+  Different types of iteration control
+
+* Recursion
+  What is recursion ?
+  When we need to use recursion ?
+  Sample use-cases to use recursion
+
 ### Exercises:
 #### Condition Exercises:
 * Find largest number among 3 numbers
